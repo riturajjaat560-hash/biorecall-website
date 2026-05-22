@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioRecall — Level Up Your NEET Biology</title>
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Premium Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-glow"></div>
+
+    <!-- Preloader Screen -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <i class="fa-solid fa-dna DNA-pulse"></i>
+                <span>BIO<span>RECALL</span></span>
+            </div>
+            <div class="preloader-bar">
+                <div class="preloader-progress"></div>
+            </div>
+            <p class="preloader-text">Synthesizing Neural Pathways...</p>
+        </div>
+    </div>
+
+    <!-- Animated Ambient Background Layer -->
+    <div class="bg-ambient-glow">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-dna"></i> BIO<span>RECALL</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#features" class="nav-item">Features</a>
+                <a href="#gamification" class="nav-item">Gamification</a>
+                <a href="#chapters" class="nav-item">Chapters</a>
+                <a href="#leaderboard" class="nav-item">Leaderboard</a>
+                <a href="#testimonials" class="nav-item">Success Stories</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#auth" class="btn btn-secondary btn-login">Sign In</a>
+                <a href="#get-started" class="btn btn-primary btn-glow">Start Free</a>
+                <button class="mobile-toggle" aria-label="Toggle navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Entry Container -->
+    <main>
+        
+        <!-- 1. Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="badge-live animate-reveal">
+                        <span class="pulse-dot"></span>
+                        <span class="counter-text"><strong id="live-counter">42,150</strong> NEET Aspirants Battling Live</span>
+                    </div>
+                    
+                    <h1 class="animate-reveal delay-1">
+                        Level Up Your <br>
+                        <span class="text-gradient">Biology Recall</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle animate-reveal delay-2">
+                        Stop passive reading. Gamify your NEET preparation with adaptive active-recall battles, spaced-repetition anime challenges, and AI diagnostics built to lock in 360/360 marks.
+                    </p>
+                    
+                    <div class="hero-ctas animate-reveal delay-3">
+                        <a href="#chapters" class="btn btn-primary btn-lg btn-glow">
+                            <i class="fa-solid fa-gamepad"></i> Start Learning
+                        </a>
+                        <a href="#leaderboard" class="btn btn-outline btn-lg">
+                            <i class="fa-solid fa-bolt text-accent"></i> Explore Battles
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual animate-reveal delay-2">
+                    <div class="visual-wrapper">
+                        <!-- Holographic Floating Dashboard Asset -->
+                        <div class="holo-card main-preview-card">
+                            <div class="card-header-game">
+                                <span class="game-tag">NEET MOCK BATTLE</span>
+                                <div class="window-dots"><span></span><span></span><span></span></div>
+                            </div>
+                            <div class="card-body-game">
+                                <div class="question-meta">CHAPTER 03: CELL BIO</div>
+                                <h3 class="question-text">Which organelle synthesizes lipids and steroids within eukaryotic cells?</h3>
+                                <div class="options-stack">
+                                    <div class="option-row correct">
+                                        <span class="opt-badge">A</span> Smooth Endoplasmic Reticulum
+                                        <i class="fa-solid fa-circle-check feedback-icon"></i>
+                                    </div>
+                                    <div class="option-row">
+                                        <span class="opt-badge">B</span> Rough Endoplasmic Reticulum
+                                    </div>
+                                    <div class="option-row">
+                                        <span class="opt-badge">C</span> Golgi Apparatus
+                                    </div>
+                                </div>
+                                <div class="battle-footer">
+                                    <span class="xp-earned">+45 XP Granted</span>
+                                    <span class="streak-bonus"><i class="fa-solid fa-fire"></i> 14 Day Streak</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Secondary floating decorative nodes -->
+                        <div class="floating-node node-dna">
+                            <i class="fa-solid fa-helix"></i>
+                            <span>Adenine</span>
+                        </div>
+                        <div class="floating-node node-stat">
+                            <div class="stat-ring">98%</div>
+                            <span>Accuracy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Features Section -->
+        <section class="features-section" id="features">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tagline">PLATFORM ARCHITECTURE</span>
+                    <h2>Engineered for High-Stakes Retention</h2>
+                    <p>Designed around cognitive science models to maximize retrieval strength and active memory persistence.</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card scroll-reveal">
+                        <div class="icon-box neon-purple"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h3>Recall Battles</h3>
+                        <p>Engage in real-time head-to-head live matchmaking. Solve past year NEET distributions faster than your opponents to climb ranks.</p>
+                    </div>
+                    <div class="feature-card scroll-reveal">
+                        <div class="icon-box neon-green"><i class="fa-solid fa-fire-flame-curved"></i></div>
+                        <h3>Daily Streaks</h3>
+                        <p>Maintain consistent atomic habits. Duolingo-style algorithmic protective streaks shield your XP progression against skipped days.</p>
+                    </div>
+                    <div class="feature-card scroll-reveal">
+                        <div class="icon-box neon-gold"><i class="fa-solid fa-brain"></i></div>
+                        <h3>AI Recall Engine</h3>
+                        <p>Dynamic customized intervals adjust automatically when structural weaknesses in plant histology or genetics concepts are identified.</p>
+                    </div>
+                    <div class="feature-card scroll-reveal">
+                        <div class="icon-box neon-blue"><i class="fa-solid fa-bolt"></i></div>
+                        <h3>Micro Revision</h3>
+                        <p>Bite-sized high-yield NCERT structural flowcharts designed for optimal rapid scrolling execution between primary daily tasks.</p>
+                    </div>
+                    <div class="feature-card scroll-reveal">
+                        <div class="icon-box neon-green"><i class="fa-solid fa-trophy"></i></div>
+                        <h3>Tiered Leaderboards</h3>
+                        <p>Compete weekly inside dynamically demoting and promoting leagues, scaling from Carbon League up to legendary Mythic Mitochondria.</p>
+                    </div>
+                    <div class="feature-card scroll-reveal">
+                        <div class="icon-box neon-purple"><i class="fa-solid fa-gem"></i></div>
+                        <h3>XP Rewards</h3>
+                        <p>Convert milestones into bio-currencies. Redeem custom application layouts, specialized profile labels, and hidden test brackets.</p>
+                    </div>
+                    <div class="feature-card scroll-reveal">
+                        <div class="icon-box neon-blue"><i class="fa-solid fa-chart-pie"></i></div>
+                        <h3>Smart Analytics</h3>
+                        <p>Isolate exact weak subtopics deep within your distribution profile. Track absolute response speed variations across categories over time.</p>
+                    </div>
+                    <div class="feature-card scroll-reveal">
+                        <div class="icon-box neon-gold"><i class="fa-solid fa-sliders"></i></div>
+                        <h3>Adaptive MCQs</h3>
+                        <p>Questions auto-calibrate difficulty relative to your historical responses, ensuring targeted growth without fatigue plateaus.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Gamification HUD Section -->
+        <section class="gamification-section" id="gamification">
+            <div class="section-container">
+                <div class="gamification-layout">
+                    <div class="gamify-info scroll-reveal">
+                        <span class="section-tagline">CORE HUD MECHANICS</span>
+                        <h2>The Psychology of an Addictive Learning System</h2>
+                        <p>We replaced boring linear reading checklists with structured reward systems inspired by competitive tactical gaming interfaces. Watch your statistics climb as you anchor biology subtopics into long-term memory structures.</p>
+                        
+                        <div class="hud-perks-list">
+                            <div class="perk-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <div>
+                                    <h4>Instant Dopamine Feedback Loops</h4>
+                                    <p>Animated response confirmation coupled with dynamic sound design patterns.</p>
+                                </div>
+                            </div>
+                            <div class="perk-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <div>
+                                    <h4>Tiered Achievement Milestones</h4>
+                                    <p>Unlock custom visual titles tied directly to mastery thresholds.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gamify-hud scroll-reveal">
+                        <div class="hud-container-box">
+                            <div class="hud-top-bar">
+                                <div class="hud-user-profile">
+                                    <div class="avatar-frame">
+                                        <div class="avatar-inner"></div>
+                                    </div>
+                                    <div class="avatar-meta">
+                                        <div class="user-name">Aspirant_NEET_99</div>
+                                        <div class="user-tier">GOLD TIER ELITE</div>
+                                    </div>
+                                </div>
+                                <div class="hud-counters">
+                                    <div class="counter-pill pill-streak">
+                                        <i class="fa-solid fa-fire"></i> <span class="streak-val">28</span>
+                                    </div>
+                                    <div class="counter-pill pill-currency">
+                                        <i class="fa-solid fa-coins"></i> <span class="coin-val">1,450</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="hud-progress-block">
+                                <div class="progress-labels">
+                                    <span>Level 42 (Mitochondrion)</span>
+                                    <span><strong class="counter-num" data-target="8450">0</strong> / 10,000 XP</span>
+                                </div>
+                                <div class="progress-bar-track">
+                                    <div class="progress-bar-fill" style="width: 84.5%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="badges-row">
+                                <div class="badge-card-item">
+                                    <div class="badge-icon"><i class="fa-solid fa-ribbon"></i></div>
+                                    <div class="badge-title">Cytology Master</div>
+                                </div>
+                                <div class="badge-card-item">
+                                    <div class="badge-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                                    <div class="badge-title">Flawless 100x</div>
+                                </div>
+                                <div class="badge-card-item">
+                                    <div class="badge-icon"><i class="fa-solid fa-hourglass-start"></i></div>
+                                    <div class="badge-title">Blitz Solver</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Biology Concepts Cards Section -->
+        <section class="concepts-section" id="chapters">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tagline">SYLLABUS EXPEDITIONS</span>
+                    <h2>Conquer the Core Syllabi Subdivisions</h2>
+                    <p>Select a core biology focus node to launch localized recall instances mapped accurately against modern specifications.</p>
+                </div>
+
+                <div class="concepts-grid">
+                    <div class="concept-card scroll-reveal" style="--accent-color: #a855f7;">
+                        <div class="card-bg-glow"></div>
+                        <div class="concept-icon"><i class="fa-solid fa-cubes"></i></div>
+                        <h3>Cell Structure & Function</h3>
+                        <div class="concept-meta-info">
+                            <span>42 Modules Available</span>
+                            <span>100% NCERT Core Aligned</span>
+                        </div>
+                        <div class="concept-completion">
+                            <div class="completion-text">Completion Rate: 74%</div>
+                            <div class="mini-bar"><div class="mini-bar-fill" style="width: 74%;"></div></div>
+                        </div>
+                        <button class="btn btn-card-action">Enter Arena <i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+
+                    <div class="concept-card scroll-reveal" style="--accent-color: #22c55e;">
+                        <div class="card-bg-glow"></div>
+                        <div class="concept-icon"><i class="fa-solid fa-dna"></i></div>
+                        <h3>Genetics & Evolution</h3>
+                        <div class="concept-meta-info">
+                            <span>38 Modules Available</span>
+                            <span>High-Yield Weighted</span>
+                        </div>
+                        <div class="concept-completion">
+                            <div class="completion-text">Completion Rate: 45%</div>
+                            <div class="mini-bar"><div class="mini-bar-fill" style="width: 45%;"></div></div>
+                        </div>
+                        <button class="btn btn-card-action">Enter Arena <i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+
+                    <div class="concept-card scroll-reveal" style="--accent-color: #3b82f6;">
+                        <div class="card-bg-glow"></div>
+                        <div class="concept-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                        <h3>Human Physiology</h3>
+                        <div class="concept-meta-info">
+                            <span>56 Modules Available</span>
+                            <span>Maximum Exam Weight</span>
+                        </div>
+                        <div class="concept-completion">
+                            <div class="completion-text">Completion Rate: 90%</div>
+                            <div class="mini-bar"><div class="mini-bar-fill" style="width: 90%;"></div></div>
+                        </div>
+                        <button class="btn btn-card-action">Enter Arena <i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+
+                    <div class="concept-card scroll-reveal" style="--accent-color: #eab308;">
+                        <div class="card-bg-glow"></div>
+                        <div class="concept-icon"><i class="fa-solid fa-seedling"></i></div>
+                        <h3>Plant Kingdom</h3>
+                        <div class="concept-meta-info">
+                            <span>29 Modules Available</span>
+                            <span>Morphology Focus Matrix</span>
+                        </div>
+                        <div class="concept-completion">
+                            <div class="completion-text">Completion Rate: 12%</div>
+                            <div class="mini-bar"><div class="mini-bar-fill" style="width: 12%;"></div></div>
+                        </div>
+                        <button class="btn btn-card-action">Enter Arena <i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+
+                    <div class="concept-card scroll-reveal" style="--accent-color: #06b6d4;">
+                        <div class="card-bg-glow"></div>
+                        <div class="concept-icon"><i class="fa-solid fa-tree"></i></div>
+                        <h3>Ecology & Environment</h3>
+                        <div class="concept-meta-info">
+                            <span>31 Modules Available</span>
+                            <span>Data-Driven Trends</span>
+                        </div>
+                        <div class="concept-completion">
+                            <div class="completion-text">Completion Rate: 60%</div>
+                            <div class="mini-bar"><div class="mini-bar-fill" style="width: 60%;"></div></div>
+                        </div>
+                        <button class="btn btn-card-action">Enter Arena <i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+
+                    <div class="concept-card scroll-reveal" style="--accent-color: #ec4899;">
+                        <div class="card-bg-glow"></div>
+                        <div class="concept-icon"><i class="fa-solid fa-bacteria"></i></div>
+                        <h3>Diversity in Living World</h3>
+                        <div class="concept-meta-info">
+                            <span>34 Modules Available</span>
+                            <span>Taxonomy Mnemonics Included</span>
+                        </div>
+                        <div class="concept-completion">
+                            <div class="completion-text">Completion Rate: 0%</div>
+                            <div class="mini-bar"><div class="mini-bar-fill" style="width: 0%;"></div></div>
+                        </div>
+                        <button class="btn btn-card-action">Enter Arena <i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Leaderboard Section -->
+        <section class="leaderboard-section" id="leaderboard">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tagline">GLOBAL PVP RANKINGS</span>
+                    <h2>Mythic Mitochondria Bracket Leaders</h2>
+                    <p>Real-time point accumulation metrics updated globally from verified active study environments.</p>
+                </div>
+
+                <div class="leaderboard-wrapper scroll-reveal">
+                    <div class="leaderboard-table">
+                        <div class="table-header-row">
+                            <div class="col-rank">Rank</div>
+                            <div class="col-user">Student User</div>
+                            <div class="col-league">League Bracket</div>
+                            <div class="col-xp">Total Weekly XP</div>
+                        </div>
+                        
+                        <div class="table-body-rows">
+                            <div class="student-leader-row rank-1">
+                                <div class="col-rank"><i class="fa-solid fa-trophy gold-medal"></i> 1</div>
+                                <div class="col-user">
+                                    <div class="user-meta-display">
+                                        <div class="mini-avatar av-1"></div>
+                                        <span>Ishita_Neuro_AI</span>
+                                    </div>
+                                </div>
+                                <div class="col-league"><span class="badge-l mythic">Mythic</span></div>
+                                <div class="col-xp-val">24,850 XP</div>
+                            </div>
+
+                            <div class="student-leader-row rank-2">
+                                <div class="col-rank"><i class="fa-solid fa-trophy silver-medal"></i> 2</div>
+                                <div class="col-user">
+                                    <div class="user-meta-display">
+                                        <div class="mini-avatar av-2"></div>
+                                        <span>Rahul_MedAspirant</span>
+                                    </div>
+                                </div>
+                                <div class="col-league"><span class="badge-l mythic">Mythic</span></div>
+                                <div class="col-xp-val">22,110 XP</div>
+                            </div>
+
+                            <div class="student-leader-row rank-3">
+                                <div class="col-rank"><i class="fa-solid fa-trophy bronze-medal"></i> 3</div>
+                                <div class="col-user">
+                                    <div class="user-meta-display">
+                                        <div class="mini-avatar av-3"></div>
+                                        <span>Priyanka_360_Goal</span>
+                                    </div>
+                                </div>
+                                <div class="col-league"><span class="badge-l mythic">Mythic</span></div>
+                                <div class="col-xp-val">21,400 XP</div>
+                            </div>
+
+                            <div class="student-leader-row">
+                                <div class="col-rank">4</div>
+                                <div class="col-user">
+                                    <div class="user-meta-display">
+                                        <div class="mini-avatar av-4"></div>
+                                        <span>Dev_Genetics_God</span>
+                                    </div>
+                                </div>
+                                <div class="col-league"><span class="badge-l diamond">Diamond</span></div>
+                                <div class="col-xp-val">19,820 XP</div>
+                            </div>
+
+                            <div class="student-leader-row">
+                                <div class="col-rank">5</div>
+                                <div class="col-user">
+                                    <div class="user-meta-display">
+                                        <div class="mini-avatar av-5"></div>
+                                        <span>Ananya_CellBio99</span>
+                                    </div>
+                                </div>
+                                <div class="col-league"><span class="badge-l diamond">Diamond</span></div>
+                                <div class="col-xp-val">18,540 XP</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Testimonial Feedback Section -->
+        <section class="testimonials-section" id="testimonials">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tagline">VALIDATED CONVERSIONS</span>
+                    <h2>From Gamers to Medical Students</h2>
+                    <p>Discover how continuous active processing loops transform standard performance profiles.</p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card scroll-reveal">
+                        <div class="quote-mark"><i class="fa-solid fa-quote-left"></i></div>
+                        <p class="testimonial-body">"I was stuck at 260 marks in Biology mocks for months. The game-mechanic of Battle mode made me crave problem solving. Hit a perfect 360/360 in NEET 2025. Absolute game changer startup model."</p>
+                        <div class="testimonial-user">
+                            <div class="user-avatar-img t-1"></div>
+                            <div class="user-details-text">
+                                <h4>Dr. Amit Sharma</h4>
+                                <span>AIIMS New Delhi Admit</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card scroll-reveal">
+                        <div class="quote-mark"><i class="fa-solid fa-quote-left"></i></div>
+                        <p class="testimonial-body">"The spaced-repetition logic here targeted my structural blind spots automatically. Plant taxonomy felt effortless instead of tedious. It's essentially structural Duolingo optimized precisely for high tier medical entries."</p>
+                        <div class="testimonial-user">
+                            <div class="user-avatar-img t-2"></div>
+                            <div class="user-details-text">
+                                <h4>Riya Iyer</h4>
+                                <span>MAMC, New Delhi</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card scroll-reveal">
+                        <div class="quote-mark"><i class="fa-solid fa-quote-left"></i></div>
+                        <p class="testimonial-body">"Daily streak protection saved me on days I felt completely exhausted. Competing in the Mythic Mitochondria league pushed my processing speeds up over 40% before primary exam deployment."</p>
+                        <div class="testimonial-user">
+                            <div class="user-avatar-img t-3"></div>
+                            <div class="user-details-text">
+                                <h4>Karan Malhotra</h4>
+                                <span>AFMC, Pune Selection</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Final Action Conversion CTA Section -->
+        <section class="final-cta-section" id="get-started">
+            <div class="cta-inner-glow-box section-container scroll-reveal">
+                <div class="cta-decoration-orbs">
+                    <div class="cta-orb dynamic-1"></div>
+                    <div class="cta-orb dynamic-2"></div>
+                </div>
+                <h2>Ready to Recall Biology Faster?</h2>
+                <p>Construct lightning fast retrieval speeds, safeguard your daily momentum matrices, and secure your destination seat inside competitive medical institutions.</p>
+                <div class="cta-btn-wrapper">
+                    <a href="#register" class="btn btn-primary btn-lg btn-glow">Join BioRecall Arena</a>
+                    <a href="#trial" class="btn btn-outline btn-lg">Start Free Practice</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 8. Premium Futuristic Footer -->
+    <footer class="premium-footer">
+        <div class="footer-top section-container">
+            <div class="footer-brand-column">
+                <a href="#" class="logo">
+                    <i class="fa-solid fa-dna"></i> BIO<span>RECALL</span>
+                </a>
+                <p class="brand-desc">Next-generation cognitive active-recall mechanics optimized explicitly for competitive medical entrance structures. Engineered for absolute biological retention mastery.</p>
+                <div class="social-row-links">
+                    <a href="#" aria-label="Discord Interface"><i class="fa-brands fa-discord"></i></a>
+                    <a href="#" aria-label="X Social Media Platform"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="YouTube Channel"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="Telegram Support Hub"><i class="fa-brands fa-telegram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links-column">
+                <h4>System Arenas</h4>
+                <a href="#chapters">Cell Core Biology</a>
+                <a href="#chapters">Genetics Node Matrix</a>
+                <a href="#chapters">Human Anatomy Engines</a>
+                <a href="#chapters">Plant Histology Pods</a>
+            </div>
+
+            <div class="footer-links-column">
+                <h4>Platform Pillars</h4>
+                <a href="#features">Real-Time Head-To-Head</a>
+                <a href="#features">Daily Streak Protection</a>
+                <a href="#features">Weekly League Tiers</a>
+                <a href="#features">AI Retrieval Intervals</a>
+            </div>
+
+            <div class="footer-links-column">
+                <h4>Operational Scope</h4>
+                <a href="#">Security Matrix</a>
+                <a href="#">Developer API</a>
+                <a href="#">Terms of Deployment</a>
+                <a href="#">Privacy Settings</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom-bar">
+            <div class="section-container bottom-flex">
+                <p>&copy; 2026 BioRecall Learning Systems Inc. Designed for elite metric execution.</p>
+                <div class="server-status">
+                    <span class="status-indicator"></span> Cluster Status: Optimal Node Active
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
